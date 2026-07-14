@@ -18,3 +18,6 @@ config.yaml
 
 # logs
 logs/
+
+# outputs 
+outputs/
