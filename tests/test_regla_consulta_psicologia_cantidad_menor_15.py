@@ -19,6 +19,14 @@ def sample_df() -> pd.DataFrame:
             "TERAPIA FISICA",  # No Cumple: Falta CONSULTA y PSICOLOGIA
             "CONSULTA PSICOLOGIA GRUPAL",  # Cumple: Cantidad 15 (debe ser <= 15)
         ],
+        "DESCRIPCION_OSI": [
+            "CONSULTA DE PSICOLOGIA CLINICA",  # Cumple: CONSULTA + PSICOLOGIA + <15
+            "CONSULTA PSICOLOGIA CONTROL",  # Cumple: CONSULTA + PSICOLOGIA + <15
+            "CONSULTA MEDICINA GENERAL",  # No Cumple: Falta PSICOLOGIA
+            "TERAPIA FISICA",  # No Cumple: Falta CONSULTA y PSICOLOGIA
+            "CONSULTA PSICOLOGIA GRUPAL",  # Cumple: Cantidad 15 (debe ser <= 15)
+        ],
+
         "CANTIDAD_PROCEDIMIENTO": [
             5,
             14,

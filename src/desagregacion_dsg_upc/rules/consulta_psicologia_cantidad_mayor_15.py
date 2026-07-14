@@ -19,7 +19,7 @@ class ReglaConsultaPsicologiaCantidadMayor15(ReglaDesagregacion):
         )
 
         mask_psicologia = (
-            df[settings.processing.column_descripcion_cups]
+            df[settings.processing.column_descripcion_osi]
             .astype(str)
             .str.contains("PSICOLOGIA", case=False, na=False)
         )

@@ -19,7 +19,7 @@ class ReglaDescripcionTerapiaFiltroCodigos(ReglaDesagregacion):
         )
 
         mask_codigo = df[settings.processing.column_codigo_osi].isin(
-            [999301, 1003524, 991800]
+            ["999301", "1003524", "991800"]
         )
 
         return mask_terapia | mask_codigo

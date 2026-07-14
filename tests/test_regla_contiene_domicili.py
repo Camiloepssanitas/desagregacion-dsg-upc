@@ -14,6 +14,14 @@ def sample_df() -> pd.DataFrame:
             "SERVICIO DE URGENCIAS",  # No Cumple
             "OXIGENO DOMICILIARIO",  # Cumple
         ],
+        "DESCRIPCION_OSI": [
+            "VISITA DOMICILIARIA",  # Cumple: Contiene DOMICILI
+            "CONSULTA MEDICA GENERAL",  # No Cumple
+            "ATENCION DOMICILIARIA POR ENFERMERIA",  # Cumple
+            "SERVICIO DE URGENCIAS",  # No Cumple
+            "OXIGENO DOMICILIARIO",  # Cumple
+        ],
+
         "CANTIDAD_PROCEDIMIENTO": [
             3,
             1,

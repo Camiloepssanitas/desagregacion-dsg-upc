@@ -14,12 +14,20 @@ def sample_df() -> pd.DataFrame:
             "PROCEDIMIENTO ESPECIAL",  # No cumple por descripción, pero veremos el código
             "OTRO SERVICIO",  # No cumple
         ],
+        "DESCRIPCION_OSI": [
+            "TERAPIA FISICA",  # Cumple: Contiene TERAPIA
+            "CONSULTA MEDICA GENERAL",  # No Cumple
+            "SESION DE TERAPIA OCUPACIONAL",  # Cumple: Contiene TERAPIA
+            "PROCEDIMIENTO ESPECIAL",  # No cumple por descripción, pero veremos el código
+            "OTRO SERVICIO",  # No cumple
+        ],
+
         "CODIGO_OSI": [
-            12345,
-            67890,
-            11111,
-            999301,  # Cumple: Código en lista
-            1003524, # Cumple: Código en lista
+            "12345",
+            "67890",
+            "11111",
+            "999301",  # Cumple: Código en lista
+            "1003524", # Cumple: Código en lista
         ],
         "CANTIDAD_PROCEDIMIENTO": [
             2,

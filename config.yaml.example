@@ -5,3 +5,15 @@ processing:
   query_input: |
     SELECT * FROM your_table_name_here
   output_file: outputs/your_output_file_name.csv
+  columns_dinero: ["column1", "column2"]
+  column_fecha: "fecha"
+  column_desagregacion: "desagregacion"
+  column_descripcion_cups: "Descripción CUPS"
+  column_valor_liquidado: "Valor Liquidado"
+  column_codigo_osi: "Codigo_OSI"
+  column_fecha_radicacion: "Fecha de Radicacion"
+  column_numero_radicacion: "Numero de Radicacion"
+  column_numero_identificacion_usuario: "Numero_Identificacion_Usuario"
+  column_descripcion_osi: "Descripcion OSI"
+  output_marca_paquete: outputs/MarcaPaquete.csv
+  output_desagregacion: outputs/Desagregacion.csv

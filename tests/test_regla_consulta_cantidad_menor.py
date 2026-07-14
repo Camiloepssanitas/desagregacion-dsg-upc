@@ -16,6 +16,13 @@ def sample_df() -> pd.DataFrame:
             "OTRO PROCEDIMIENTO",
             "CONSULTA ADICIONAL",
         ],
+        "DESCRIPCION_OSI": [
+            "CONSULTA DE PRUEBA",
+            "CONSULTA CON CANTIDAD ALTA",
+            "OTRO PROCEDIMIENTO",
+            "CONSULTA ADICIONAL",
+        ],
+
         "CANTIDAD_PROCEDIMIENTO": [3, 10, 5, 1],
         "VALOR_NETO": [3000.0, 5000.0, 1000.0, 1500.0],
         "FECHA_INICIO_TRATAMIENTO": [

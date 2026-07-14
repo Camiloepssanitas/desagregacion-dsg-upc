@@ -15,7 +15,7 @@ class YamlSettingsSource(PydanticBaseSettingsSource):
 
     def __call__(self) -> dict[str, Any]:
         try:
-            with open("config.yaml", "r") as f:
+            with open("config.yaml", "r", encoding="utf-8") as f:
                 return yaml.safe_load(f)
         except FileNotFoundError:
             return {}
@@ -30,6 +30,13 @@ class ProcessingConfig(BaseModel):
     column_descripcion_cups: str
     column_valor_liquidado: str
     column_codigo_osi: str
+    column_fecha_radicacion: str = "Fecha de Radicacion"
+    column_fecha_prestacion: str = "Fecha_prestacion"
+    column_numero_radicacion: str = "Numero de Radicacion"
+    column_numero_identificacion_usuario: str = "Numero_Identificacion_Usuario"
+    column_descripcion_osi: str = "Descripcion OSI"
+    output_marca_paquete: str
+    output_desagregacion: str
 
 
 class Settings(BaseSettings):

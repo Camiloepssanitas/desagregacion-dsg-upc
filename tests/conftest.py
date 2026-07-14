@@ -9,6 +9,13 @@ class MockProcessingConfig:
         self.column_fecha = "FECHA_INICIO_TRATAMIENTO"
         self.column_valor_liquidado = "VALOR_LIQUIDADO"
         self.column_codigo_osi = "CODIGO_OSI"
+        self.column_fecha_radicacion = "FECHA_RADICACION"
+        self.column_fecha_prestacion = "FECHA_PRESTACION"
+        self.column_numero_radicacion = "NUMERO_RADICACION"
+        self.column_numero_identificacion_usuario = "NUMERO_IDENTIFICACION_USUARIO"
+        self.column_descripcion_osi = "DESCRIPCION_OSI"
+        self.output_marca_paquete = "mock_marca_paquete.csv"
+        self.output_desagregacion = "mock_desagregacion.csv"
 
 
 class MockSettings:
@@ -31,7 +38,8 @@ def settings_mock(monkeypatch):
         "desagregacion_dsg_upc.rules.contiene_domicili.settings",
         "desagregacion_dsg_upc.rules.contiene_curaci.settings",
         "desagregacion_dsg_upc.rules.contiene_terapia_codigo_osi.settings",
-        # "desagregacion_dsg_upc.rules.nueva_regla.settings",
+        "desagregacion_dsg_upc.rules.traslados_cantidad_menor_21.settings",
+        "main.settings",
     ]
 
     for module_path in modules_to_patch:

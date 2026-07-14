@@ -14,6 +14,14 @@ def sample_df() -> pd.DataFrame:
             "SERVICIO DE URGENCIAS",  # No Cumple
             "MATERIAL DE CURACION",  # Cumple
         ],
+        "DESCRIPCION_OSI": [
+            "CURACION DE HERIDA",  # Cumple: Contiene CURACI
+            "CONSULTA MEDICA GENERAL",  # No Cumple
+            "PROCEDIMIENTO DE CURACION",  # Cumple
+            "SERVICIO DE URGENCIAS",  # No Cumple
+            "MATERIAL DE CURACION",  # Cumple
+        ],
+
         "CANTIDAD_PROCEDIMIENTO": [
             3,
             1,

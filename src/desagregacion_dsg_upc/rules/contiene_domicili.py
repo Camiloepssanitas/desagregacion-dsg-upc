@@ -12,7 +12,7 @@ class ReglaDescripcionDomicili(ReglaDesagregacion):
 
     def identificar(self, df: pd.DataFrame) -> pd.Series:
         mask_domicili = (
-            df[settings.processing.column_descripcion_cups]
+            df[settings.processing.column_descripcion_osi]
             .astype(str)
             .str.contains("DOMICILI", case=False, na=False)
         )
