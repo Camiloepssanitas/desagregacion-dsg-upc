@@ -98,10 +98,12 @@ def fetch_data_in_chunks(
     )  # Log first 100 chars of query
     try:
         # Use pandas read_sql with chunksize for efficient memory usage
+        # dtype="string" conserva los NULL como <NA> (con dtype="str" se volvían el texto "None");
+        # luego se pasa a object con None para que to_csv los escriba vacíos.
         for chunk in pd.read_sql_query(
-            text(query), conn, chunksize=chunk_size, dtype="str"
+            text(query), conn, chunksize=chunk_size, dtype="string"
         ):
-            yield chunk
+            yield chunk.astype(object).where(chunk.notna(), None)
         logger.info("Finished fetching data in chunks.")
     except Exception as e:
         logger.exception(
